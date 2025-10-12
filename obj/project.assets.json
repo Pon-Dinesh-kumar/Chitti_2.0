@@ -159,23 +159,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\New\\.nuget\\packages\\": {},
+    "C:\\Users\\Kiruthik Kumar M\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\New\\Desktop\\Chitti_2.0\\LineBuddy.csproj",
+      "projectUniqueName": "C:\\Users\\Kiruthik Kumar M\\Desktop\\Chitti_2.0\\LineBuddy.csproj",
       "projectName": "Chitti",
-      "projectPath": "C:\\Users\\New\\Desktop\\Chitti_2.0\\LineBuddy.csproj",
-      "packagesPath": "C:\\Users\\New\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\New\\Desktop\\Chitti_2.0\\obj\\",
+      "projectPath": "C:\\Users\\Kiruthik Kumar M\\Desktop\\Chitti_2.0\\LineBuddy.csproj",
+      "packagesPath": "C:\\Users\\Kiruthik Kumar M\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Kiruthik Kumar M\\Desktop\\Chitti_2.0\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\New\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Kiruthik Kumar M\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -237,7 +237,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.300/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

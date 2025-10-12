@@ -234,13 +234,13 @@
                     <Label Content="Choose your AI personality:" Foreground="White" Margin="0,0,0,5"/>
                     <ComboBox x:Name="PersonalityComboBox" 
                               Background="#FF3F3F46" 
-                              Foreground="White" 
+                              Foreground="Black" 
                               BorderBrush="#FF686868"
                               Margin="0,5,0,10"
                               SelectionChanged="PersonalityComboBox_SelectionChanged">
                         <ComboBox.Resources>
                             <Style TargetType="ComboBox">
-                                <Setter Property="Foreground" Value="White"/>
+                                <Setter Property="Foreground" Value="Black"/>
                                 <Setter Property="Background" Value="#FF3F3F46"/>
                                 <Setter Property="BorderBrush" Value="#FF686868"/>
                             </Style>
@@ -629,13 +629,13 @@
                                 <Label Content="Choose your AI provider:" Foreground="White" Margin="0,0,0,5"/>
                                 <ComboBox x:Name="LLMProviderComboBox" 
                                           Background="#FF3F3F46" 
-                                          Foreground="White" 
+                                          Foreground="Black" 
                                           BorderBrush="#FF686868"
                                           Margin="0,0,0,10"
                                           SelectionChanged="LLMProviderComboBox_SelectionChanged">
                                     <ComboBox.Resources>
                                         <Style TargetType="ComboBox">
-                                            <Setter Property="Foreground" Value="White"/>
+                                            <Setter Property="Foreground" Value="Black"/>
                                             <Setter Property="Background" Value="#FF3F3F46"/>
                                             <Setter Property="BorderBrush" Value="#FF686868"/>
                                         </Style>
@@ -653,6 +653,9 @@
                                                     <Setter Property="Foreground" Value="White"/>
                                                 </Trigger>
                                             </Style.Triggers>
+                                        </Style>
+                                        <Style TargetType="TextBlock">
+                                            <Setter Property="Foreground" Value="White"/>
                                         </Style>
                                     </ComboBox.Resources>
                                     <ComboBoxItem Content="Google Gemini (Fast)" Tag="gemini"/>
